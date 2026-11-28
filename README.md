@@ -16,14 +16,17 @@ part can be reused there.
    per source and licence
 3. **nearby:** lists charge points around a position, the way an app would show them
 
+Along the way it hides stale live data (source silent > 30 min) and BNetzA register entries that
+duplicate an operator feed.
+
 ## First results (Stuttgart, 30 km radius, 2026-11-29)
 
 | | |
 |---|---|
-| Locations / charge points | 3,296 / 11,790 |
-| with live status (fresh) | 54.5 % |
-| with ad-hoc price | 54.1 % |
-| DC charge points with price | 58.8 % |
+| Locations / charge points shown | 3,122 / 11,406 (174 duplicates hidden) |
+| with live status (fresh) | 56.3 % |
+| with ad-hoc price | 56.0 % |
+| DC charge points with price | 59.2 % |
 | Median ad-hoc price AC / DC | 0.49 / 0.79 €/kWh (gross) |
 
 Findings so far: [docs/findings.md](docs/findings.md)
@@ -43,13 +46,25 @@ python3 -m venv .venv            # on Ubuntu: needs `sudo apt install python3.12
 `ladedaten fetch --all` downloads all of Germany (~110 requests, ~20 min, ~200 MB).
 Please be gentle with the free API.
 
-## Development
+## How to verify
 
 ```bash
-.venv/bin/ruff format . && .venv/bin/ruff check . && .venv/bin/pytest
+./check.sh        # formatting, lint and all tests in one go
 ```
 
-Tests run against a small fixture cut from real API responses (`tests/fixtures/`).
+The project is kept small on purpose so it can be reviewed in one sitting:
+
+| File | What it does |
+|---|---|
+| `src/ladedaten/model.py` | data model + `mark_stale` (freshness rule) |
+| `src/ladedaten/mobidata.py` | download and parse the OCPDB API |
+| `src/ladedaten/dedup.py` | duplicate detection (register vs operator feed) |
+| `src/ladedaten/stats.py` | report and radius search |
+| `src/ladedaten/cli.py` | command line |
+| `tests/` | tests against real API excerpts (`tests/fixtures/`), each rule with an example |
+
+Every rule (VAT, freshness, duplicates) has a test with a real example and the reason written next
+to it. No network access is needed for the tests.
 
 ## Data licences
 
