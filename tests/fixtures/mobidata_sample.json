@@ -1,0 +1,376 @@
+{
+ "locations": [
+  {
+   "address": "Viktoriastr. 5",
+   "postal_code": "44532",
+   "city": "Lünen",
+   "state": "Nordrhein-Westfalen",
+   "country": "DEU",
+   "time_zone": "Europe/Berlin",
+   "last_updated": "2026-11-26T13:19:41Z",
+   "has_in_person_support": false,
+   "facilities": [],
+   "facility_description": "",
+   "id": "72555",
+   "publish": true,
+   "original_id": "1002913",
+   "source": "bnetza_api",
+   "official_region_code": "059780024024",
+   "opening_times": {
+    "twentyfourseven": true
+   },
+   "coordinates": {
+    "latitude": 51.608953,
+    "longitude": 7.522998,
+    "lat": 51.608953,
+    "lon": 7.522998
+   },
+   "operator": {
+    "name": "Stadtwerke Lünen Infrastrukturbau GmbH"
+   },
+   "charging_pool": [
+    {
+     "capabilities": [
+      "CONTACTLESS_CARD_SUPPORT",
+      "DEBIT_CARD_PAYABLE",
+      "REMOTE_START_STOP_CAPABLE",
+      "RFID_READER"
+     ],
+     "last_updated": "2026-11-26T13:19:41Z",
+     "id": "66946511",
+     "original_uid": "1002913",
+     "go_live_date": "2019-02-20",
+     "max_power": {
+      "unit": "KW",
+      "value": 22.0
+     },
+     "evses": [
+      {
+       "uid": "259994189",
+       "evse_id": "DELUEE001601",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "last_updated": "2026-11-26T13:19:41Z",
+       "original_uid": "BNETZA*1002913*1",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "format": "SOCKET",
+         "power_type": "AC_3_PHASE",
+         "max_voltage": 400,
+         "max_amperage": 32,
+         "max_electric_power": 11000,
+         "last_updated": "2026-11-26T13:19:41Z",
+         "id": "260768225",
+         "original_id": "1"
+        }
+       ]
+      },
+      {
+       "uid": "259994190",
+       "evse_id": "DELUEE001602",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "last_updated": "2026-11-26T13:19:41Z",
+       "original_uid": "BNETZA*1002913*2",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "format": "SOCKET",
+         "power_type": "AC_3_PHASE",
+         "max_voltage": 400,
+         "max_amperage": 32,
+         "max_electric_power": 11000,
+         "last_updated": "2026-11-26T13:19:41Z",
+         "id": "260768226",
+         "original_id": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jettingen, Germany",
+   "address": "Robert-Bosch Straße 10",
+   "postal_code": "89343",
+   "city": "Jettingen-Scheppach",
+   "country": "DEU",
+   "time_zone": "Europe/Berlin",
+   "last_updated": "2026-11-28T23:40:48Z",
+   "has_in_person_support": false,
+   "facilities": [],
+   "facility_description": "",
+   "id": "315318",
+   "publish": true,
+   "original_id": "7b237cca-061e-4aeb-98fb-7197f805df35",
+   "source": "datex2_tesla",
+   "official_region_code": "097740144144",
+   "opening_times": {
+    "twentyfourseven": true
+   },
+   "coordinates": {
+    "latitude": 48.411111,
+    "longitude": 10.440637,
+    "lat": 48.411111,
+    "lon": 10.440637
+   },
+   "operator": {
+    "name": "Tesla, Inc."
+   },
+   "owner": {
+    "name": "Tesla, Inc."
+   },
+   "charging_pool": [
+    {
+     "capabilities": [
+      "CREDIT_CARD_PAYABLE",
+      "DEBIT_CARD_PAYABLE",
+      "REMOTE_START_STOP_CAPABLE",
+      "RFID_READER"
+     ],
+     "last_updated": "2026-11-28T23:40:48Z",
+     "service_type": "UNATTENDED",
+     "id": "67448437",
+     "original_uid": "7b237cca-061e-4aeb-98fb-7197f805df35",
+     "max_power": {
+      "unit": "W",
+      "value": 250000.0
+     },
+     "evses": [
+      {
+       "uid": "262456524",
+       "evse_id": "DE*TSL*E0P169N",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "last_updated": "2026-11-28T23:40:48Z",
+       "status_last_updated": "2026-11-28T23:40:48Z",
+       "original_uid": "DE*TSL*E0P169N",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2_COMBO",
+         "format": "CABLE",
+         "power_type": "DC",
+         "max_voltage": 470,
+         "max_amperage": 1000,
+         "max_electric_power": 250000,
+         "last_updated": "2026-11-23T16:50:10Z",
+         "id": "263243927",
+         "original_id": "0"
+        }
+       ]
+      },
+      {
+       "uid": "262456530",
+       "evse_id": "DE*TSL*E0P15WV",
+       "status": "CHARGING",
+       "presence": "PRESENT",
+       "last_updated": "2026-11-28T22:25:36Z",
+       "status_last_updated": "2026-11-28T22:25:36Z",
+       "original_uid": "DE*TSL*E0P15WV",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2_COMBO",
+         "format": "CABLE",
+         "power_type": "DC",
+         "max_voltage": 470,
+         "max_amperage": 1000,
+         "max_electric_power": 250000,
+         "last_updated": "2026-11-23T16:50:10Z",
+         "id": "263243933",
+         "original_id": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "900001",
+   "source": "datex2_enbw",
+   "name": "EnBW Testpark (Fixture)",
+   "address": "Teststraße 1",
+   "postal_code": "70173",
+   "city": "Stuttgart",
+   "country": "DEU",
+   "coordinates": {
+    "latitude": 48.7758,
+    "longitude": 9.1829
+   },
+   "operator": {
+    "name": "EnBW mobility+ AG und Co.KG"
+   },
+   "charging_pool": [
+    {
+     "id": "1",
+     "evses": [
+      {
+       "uid": "262356320",
+       "evse_id": "DE*EBW*E904561*2",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "last_updated": "2026-11-28T01:23:48Z",
+       "status_last_updated": "2026-10-26T00:40:09Z",
+       "original_uid": "DE*EBW*E904561*2",
+       "capabilities": [
+        "REMOTE_START_STOP_CAPABLE",
+        "RFID_READER"
+       ],
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2_COMBO",
+         "format": "CABLE",
+         "power_type": "DC",
+         "max_voltage": 1000,
+         "max_amperage": 300,
+         "max_electric_power": 300000,
+         "last_updated": "2026-11-28T01:23:48Z",
+         "id": "263142012",
+         "tariff_ids": [
+          "66bc92a2d399e040daffb65c6f594315"
+         ],
+         "original_id": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tariffs": [
+  {
+   "source": "datex2_enbw",
+   "currency": "EUR",
+   "last_updated": "2026-11-27T00:24:11Z",
+   "id": "132614",
+   "elements": [
+    {
+     "price_components": [
+      {
+       "type": "ENERGY",
+       "price": 0.66386555,
+       "taxes": [
+        {
+         "name": "VAT",
+         "percentage": "19"
+        }
+       ],
+       "tax_included": false
+      }
+     ]
+    },
+    {
+     "price_components": [
+      {
+       "type": "TIME",
+       "price": 0.20168067,
+       "taxes": [
+        {
+         "name": "VAT",
+         "percentage": "19"
+        }
+       ],
+       "tax_included": false
+      }
+     ],
+     "restrictions": {
+      "min_duration": 1800,
+      "max_duration": 0
+     }
+    }
+   ],
+   "original_id": "66bc92a2d399e040daffb65c6f594315",
+   "tax_included": "NO"
+  }
+ ],
+ "tariff_associations": [
+  {
+   "id": "139765",
+   "original_id": "5bed1d30340468e5955f0d4361afd7cb",
+   "source": "datex2_enbw",
+   "tariff_id": "132614",
+   "start_date_time": "2026-08-03T08:26:59.815000+00:00",
+   "last_updated": "2026-11-27T00:24:11.746000+00:00",
+   "audience": "AD_HOC_PAYMENT",
+   "evses": [
+    {
+     "evse_uid": "262356320"
+    }
+   ],
+   "connectors": []
+  }
+ ],
+ "sources": [
+  {
+   "uid": "bnetza_api",
+   "name": "Bundesnetzagentur",
+   "public_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html",
+   "static_data_updated_at": "2026-11-26T13:15:43Z",
+   "realtime_data_updated_at": null,
+   "attribution_license": "cc-by/4.0",
+   "attribution_contributor": null,
+   "attribution_url": "http://dcat-ap.de/def/licenses/cc-by/4.0",
+   "static_status": "ACTIVE",
+   "realtime_status": "PROVISIONED",
+   "static_error_count": 0,
+   "realtime_error_count": 0,
+   "id": 5,
+   "created": "2025-05-20T07:23:11Z",
+   "modified": "2026-11-26T10:21:11Z"
+  },
+  {
+   "uid": "datex2_enbw",
+   "name": "EnBW Datex II",
+   "public_url": "https://mobilithek.info/offers/907574882292453376",
+   "static_data_updated_at": "2026-11-27T00:24:51Z",
+   "realtime_data_updated_at": "2026-11-28T15:59:01Z",
+   "attribution_license": "cc-by/4.0",
+   "attribution_contributor": "EnBW AG",
+   "attribution_url": "http://dcat-ap.de/def/licenses/cc-by/4.0",
+   "static_status": "ACTIVE",
+   "realtime_status": "ACTIVE",
+   "static_error_count": 0,
+   "realtime_error_count": 0,
+   "id": 14,
+   "created": "2026-03-24T11:58:39Z",
+   "modified": "2026-11-28T22:32:28Z"
+  },
+  {
+   "uid": "datex2_eulektro",
+   "name": "Eulektro Datex II",
+   "public_url": "https://mobilithek.info/offers/973938793916375040",
+   "static_data_updated_at": "2026-11-25T23:03:18Z",
+   "realtime_data_updated_at": null,
+   "attribution_license": null,
+   "attribution_contributor": "Eulektro GmbH",
+   "attribution_url": null,
+   "static_status": "ACTIVE",
+   "realtime_status": "PROVISIONED",
+   "static_error_count": 0,
+   "realtime_error_count": 0,
+   "id": 24,
+   "created": "2026-11-26T13:15:31Z",
+   "modified": "2026-11-26T10:21:11Z"
+  },
+  {
+   "uid": "datex2_tesla",
+   "name": "Tesla Datex II",
+   "public_url": "https://mobilithek.info/offers/953828817873125376",
+   "static_data_updated_at": "2026-11-27T08:00:30Z",
+   "realtime_data_updated_at": "2026-11-28T23:44:10Z",
+   "attribution_license": "cc-zero",
+   "attribution_contributor": null,
+   "attribution_url": "http://dcat-ap.de/def/licenses/cc-zero",
+   "static_status": "ACTIVE",
+   "realtime_status": "ACTIVE",
+   "static_error_count": 0,
+   "realtime_error_count": 0,
+   "id": 15,
+   "created": "2026-04-28T09:20:58Z",
+   "modified": "2026-11-28T09:30:49Z"
+  }
+ ]
+}

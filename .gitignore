@@ -1,0 +1,15 @@
+# Heruntergeladene Rohdaten und Auswertungen (groß, jederzeit neu erzeugbar)
+data/
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Zugangsdaten (z. B. Mobilithek) niemals committen
+.env
+*.pem
+*.p12
+secrets/
