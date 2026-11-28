@@ -81,6 +81,9 @@ class Location:
     lon: float
     operator: str | None
     evses: list[Evse] = field(default_factory=list)
+    # Set by dedup.mark_duplicates: this (register) entry describes the same site as another one.
+    duplicate_of: str | None = None
+    duplicate_score: float | None = None
 
 
 STALE = "STALE"  # had a live status, but the source has not delivered for too long

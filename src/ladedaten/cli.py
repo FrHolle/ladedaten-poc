@@ -16,6 +16,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from . import mobidata
+from .dedup import mark_duplicates
 from .model import mark_stale
 from .stats import nearby, report
 
@@ -43,6 +44,8 @@ def _load_model():
     locations = [mobidata.parse_location(raw, index) for raw in _load("locations")]
     fetched_at = datetime.fromtimestamp((RAW_DIR / "locations.json").stat().st_mtime, UTC)
     stale = mark_stale(locations, sources, now=fetched_at)
+    dupes = mark_duplicates(locations)
+    print(f"Hinweis: {dupes:,} Register-Einträge als Duplikat eines Betreiber-Eintrags erkannt")
     if stale:
         print(f"Hinweis: {stale:,} Live-Status aus Quellen ohne aktuelle Lieferung → STALE\n")
     return locations, sources
@@ -71,7 +74,9 @@ def cmd_stats(_: argparse.Namespace) -> None:
 
 def cmd_nearby(args: argparse.Namespace) -> None:
     locations, sources = _load_model()
-    hits = nearby(locations, args.lat, args.lon, args.radius_km, args.min_kw, args.dc)
+    hits = nearby(
+        locations, args.lat, args.lon, args.radius_km, args.min_kw, args.dc, args.mit_duplikaten
+    )
     for dist, loc in hits[: args.limit]:
         evses = loc.evses
         free = sum(e.status == "AVAILABLE" for e in evses)
@@ -115,6 +120,7 @@ def main(argv: list[str] | None = None) -> None:
     n.add_argument("--min-kw", type=float, default=0)
     n.add_argument("--dc", action="store_true", help="nur Schnelllader (DC)")
     n.add_argument("--limit", type=int, default=25)
+    n.add_argument("--mit-duplikaten", action="store_true", help="Register-Duplikate zeigen")
     n.set_defaults(func=cmd_nearby)
 
     args = p.parse_args(argv)

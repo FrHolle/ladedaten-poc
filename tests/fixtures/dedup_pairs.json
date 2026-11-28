@@ -1,0 +1,812 @@
+[
+ {
+  "case": "Bahnhofstr. 19",
+  "register": {
+   "id": "182006",
+   "source": "bnetza_api",
+   "address": "Bahnhofstr. 19",
+   "postal_code": "73061",
+   "city": "Ebersbach an der Fils",
+   "coordinates": {
+    "latitude": 48.715682,
+    "longitude": 9.525455,
+    "lat": 48.715682,
+    "lon": 9.525455
+   },
+   "operator": {
+    "name": "deer GmbH"
+   },
+   "charging_pool": [
+    {
+     "id": "66945519",
+     "evses": [
+      {
+       "uid": "259991903",
+       "evse_id": "BNETZA*1001754*1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "259991904",
+       "evse_id": "BNETZA*1001754*2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "operator_feed": {
+   "id": "368647",
+   "source": "datex2_chargecloud",
+   "name": "Ebersbach an der Fils Bahnhof",
+   "address": "Bahnhofstraße 19",
+   "postal_code": "73061",
+   "city": "Ebersbach an der Fils",
+   "coordinates": {
+    "latitude": 48.715682,
+    "longitude": 9.525455,
+    "lat": 48.715682,
+    "lon": 9.525455
+   },
+   "operator": {
+    "name": "deer GmbH"
+   },
+   "charging_pool": [
+    {
+     "id": "67526555",
+     "evses": [
+      {
+       "uid": "262892104",
+       "evse_id": "DE*753*E00156*002",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "262892103",
+       "evse_id": "DE*753*E00156*001",
+       "status": "CHARGING",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "case": "Greutlachweg 10",
+  "register": {
+   "id": "213152",
+   "source": "bnetza_api",
+   "address": "Greutlachweg 10",
+   "postal_code": "72655",
+   "city": "Altdorf",
+   "coordinates": {
+    "latitude": 48.591584,
+    "longitude": 9.275789,
+    "lat": 48.591584,
+    "lon": 9.275789
+   },
+   "operator": {
+    "name": "deer GmbH"
+   },
+   "charging_pool": [
+    {
+     "id": "66967339",
+     "evses": [
+      {
+       "uid": "260040897",
+       "evse_id": "DE*753*E00371*002",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260040896",
+       "evse_id": "DE*753*E00371*001",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "operator_feed": {
+   "id": "368312",
+   "source": "datex2_chargecloud",
+   "name": "Altdorf, Großbettlinger Straße",
+   "address": "Großbettlinger Straße 10",
+   "postal_code": "72655",
+   "city": "Altdorf",
+   "coordinates": {
+    "latitude": 48.591584,
+    "longitude": 9.275789,
+    "lat": 48.591584,
+    "lon": 9.275789
+   },
+   "operator": {
+    "name": "deer GmbH"
+   },
+   "charging_pool": [
+    {
+     "id": "67526151",
+     "evses": [
+      {
+       "uid": "262891359",
+       "evse_id": "DE*753*E00371*001",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "262891360",
+       "evse_id": "DE*753*E00371*002",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "case": "Bolzstraße 5",
+  "register": {
+   "id": "254178",
+   "source": "bnetza_api",
+   "address": "Bolzstraße 5",
+   "postal_code": "70173",
+   "city": "Stuttgart",
+   "coordinates": {
+    "latitude": 48.779974,
+    "longitude": 9.177907,
+    "lat": 48.779974,
+    "lon": 9.177907
+   },
+   "operator": {
+    "name": "E.ON Drive Germany GmbH"
+   },
+   "charging_pool": [
+    {
+     "id": "67000862",
+     "evses": [
+      {
+       "uid": "260113943",
+       "evse_id": "BNETZA*1106971*1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 11000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "operator_feed": {
+   "id": "358026",
+   "source": "datex2_ecomovement",
+   "name": "Stuttgart, Bolzstr. eBox1",
+   "address": "Bolzstr. 5",
+   "postal_code": "70173",
+   "city": "Stuttgart",
+   "coordinates": {
+    "latitude": 48.779734,
+    "longitude": 9.178,
+    "lat": 48.779734,
+    "lon": 9.178
+   },
+   "operator": {
+    "name": "E.ON Drive"
+   },
+   "charging_pool": [
+    {
+     "id": "67515251",
+     "evses": [
+      {
+       "uid": "262864022",
+       "evse_id": "DE*APC*E29000077*1",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 3680
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "case": "Heilbronner Str. 41",
+  "register": {
+   "id": "256626",
+   "source": "bnetza_api",
+   "address": "Heilbronner Str. 41",
+   "postal_code": "70191",
+   "city": "Stuttgart",
+   "coordinates": {
+    "latitude": 48.790221,
+    "longitude": 9.180149,
+    "lat": 48.790221,
+    "lon": 9.180149
+   },
+   "operator": {
+    "name": "GENO-Haus Stuttgart GmbH + Co. KG Verwaltungsgesellschaft"
+   },
+   "charging_pool": [
+    {
+     "id": "67003604",
+     "evses": [
+      {
+       "uid": "260118510",
+       "evse_id": "BNETZA*1109924*1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118511",
+       "evse_id": "BNETZA*1109924*2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003615",
+     "evses": [
+      {
+       "uid": "260118532",
+       "evse_id": "BNETZA*1125821*1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118533",
+       "evse_id": "BNETZA*1125821*2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003613",
+     "evses": [
+      {
+       "uid": "260118528",
+       "evse_id": "DE*GHS EPARDE0057S 008 *1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118529",
+       "evse_id": "DE*GHS EPARDE0057S 008 *2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003611",
+     "evses": [
+      {
+       "uid": "260118525",
+       "evse_id": "DE*GHS EPARDE0057S 006 *2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118524",
+       "evse_id": "DE*GHS EPARDE0057S 006 *1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003614",
+     "evses": [
+      {
+       "uid": "260118530",
+       "evse_id": "DE*GHS EPARDE0057S 009 *1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118531",
+       "evse_id": "DE*GHS EPARDE0057S 009 *2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003605",
+     "evses": [
+      {
+       "uid": "260118513",
+       "evse_id": "DE*GHS*EPARDE0057S001*2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118512",
+       "evse_id": "DE*GHS*EPARDE0057S001*1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003606",
+     "evses": [
+      {
+       "uid": "260118514",
+       "evse_id": "DE*GHS*EPARDE0057S002*1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118515",
+       "evse_id": "DE*GHS*EPARDE0057S002*2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003607",
+     "evses": [
+      {
+       "uid": "260118517",
+       "evse_id": "DE*GHS*EPARDE0057S003*2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118516",
+       "evse_id": "DE*GHS*EPARDE0057S003*1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003608",
+     "evses": [
+      {
+       "uid": "260118518",
+       "evse_id": "DE*GHS*EPARDE0057S010*1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118519",
+       "evse_id": "DE*GHS*EPARDE0057S010*2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003612",
+     "evses": [
+      {
+       "uid": "260118526",
+       "evse_id": "DE*GHS EPARDE0057S 007 *1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118527",
+       "evse_id": "DE*GHS EPARDE0057S 007 *2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003609",
+     "evses": [
+      {
+       "uid": "260118520",
+       "evse_id": "DE*GHS EPARDE0057S 004 *1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118521",
+       "evse_id": "DE*GHS EPARDE0057S 004 *2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67003610",
+     "evses": [
+      {
+       "uid": "260118522",
+       "evse_id": "DE*GHS EPARDE0057S 005 *1",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260118523",
+       "evse_id": "DE*GHS EPARDE0057S 005 *2",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "operator_feed": {
+   "id": "384104",
+   "source": "eaaze_pbw",
+   "name": "Heilbronner Straße 43, 70191 Stuttgart",
+   "address": "Heilbronner Straße 43",
+   "postal_code": "70191",
+   "city": "Stuttgart",
+   "coordinates": {
+    "latitude": 48.7904945,
+    "longitude": 9.1798796,
+    "lat": 48.7904945,
+    "lon": 9.1798796
+   },
+   "charging_pool": [
+    {
+     "id": "67542883",
+     "evses": [
+      {
+       "uid": "262943390",
+       "evse_id": "DE*PBW*E00042*1",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22200
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "case": "Kirchheimer Str. 142",
+  "register": {
+   "id": "338106",
+   "source": "bnetza_api",
+   "address": "Kirchheimer Str. 142",
+   "postal_code": "73249",
+   "city": "Wernau (Neckar)",
+   "coordinates": {
+    "latitude": 48.6875,
+    "longitude": 9.424417,
+    "lat": 48.6875,
+    "lon": 9.424417
+   },
+   "operator": {
+    "name": "Wirelane Public 1 GmbH"
+   },
+   "charging_pool": [
+    {
+     "id": "67031642",
+     "evses": [
+      {
+       "uid": "260176113",
+       "evse_id": "DE*WLN*EP000756",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "260176112",
+       "evse_id": "DE*WLN*EP000755",
+       "status": "STATIC",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "operator_feed": {
+   "id": "383763",
+   "source": "datex2_wirelane",
+   "name": "Wernau (Neckar) - Kirchheimer Straße 142",
+   "address": "Kirchheimer Straße 142",
+   "postal_code": "73249",
+   "city": "Wernau (Neckar)",
+   "coordinates": {
+    "latitude": 48.6875,
+    "longitude": 9.4244167,
+    "lat": 48.6875,
+    "lon": 9.4244167
+   },
+   "operator": {
+    "name": "Wirelane GmbH",
+    "emobility_uid": "WLN"
+   },
+   "charging_pool": [
+    {
+     "id": "67542541",
+     "evses": [
+      {
+       "uid": "262942077",
+       "evse_id": "99cab3bd-da37-5d02-a107-ed20364a21e0",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      },
+      {
+       "uid": "262942078",
+       "evse_id": "49b39400-a75e-5e8e-a899-0b1dc757f22f",
+       "status": "AVAILABLE",
+       "presence": "PRESENT",
+       "connectors": [
+        {
+         "standard": "IEC_62196_T2",
+         "power_type": "AC_3_PHASE",
+         "max_electric_power": 22000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

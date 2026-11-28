@@ -73,7 +73,7 @@ def test_sources_carry_licence(model):
 def test_report_counts(model):
     locs, sources = model
     text = report(list(locs.values()), sources)
-    assert "| Standorte | 3 |" in text
+    assert "| Standorte in der App | 3 |" in text
     assert "| Ladepunkte (EVSE) | 5 |" in text
     assert "| mit Live-Status | 3 (60.0 %) |" in text
     assert "| mit Ad-hoc-Preis | 1 (20.0 %) |" in text

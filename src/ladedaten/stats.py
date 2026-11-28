@@ -26,8 +26,9 @@ def _pct(part: int, total: int) -> str:
 
 
 def report(locations: list[Location], sources: dict[str, Source]) -> str:
-    """Return a Markdown report."""
-    evses = [e for loc in locations for e in loc.evses]
+    """Return a Markdown report. Percentages count only what the app would show (no duplicates)."""
+    shown = [loc for loc in locations if not loc.duplicate_of]
+    evses = [e for loc in shown for e in loc.evses]
     dc = [e for e in evses if e.is_dc]
     hpc = [e for e in evses if (e.max_kw or 0) >= HPC_KW]
     live = [e for e in evses if e.has_live_status]
@@ -38,7 +39,9 @@ def report(locations: list[Location], sources: dict[str, Source]) -> str:
         "",
         "| Kennzahl | Wert |",
         "|---|---|",
-        f"| Standorte | {len(locations):,} |",
+        f"| Standorte (gesamt) | {len(locations):,} |",
+        f"| davon Register-Duplikate, ausgeblendet | {len(locations) - len(shown):,} |",
+        f"| Standorte in der App | {len(shown):,} |",
         f"| Ladepunkte (EVSE) | {len(evses):,} |",
         f"| davon DC | {len(dc):,} ({_pct(len(dc), len(evses))}) |",
         f"| davon ≥ {HPC_KW} kW | {len(hpc):,} ({_pct(len(hpc), len(evses))}) |",
@@ -101,9 +104,12 @@ def nearby(
     radius_km: float,
     min_kw: float = 0,
     dc_only: bool = False,
+    include_duplicates: bool = False,
 ) -> list[tuple[float, Location]]:
     result = []
     for loc in locations:
+        if loc.duplicate_of and not include_duplicates:
+            continue
         dist = haversine_km(lat, lon, loc.lat, loc.lon)
         if dist > radius_km:
             continue
