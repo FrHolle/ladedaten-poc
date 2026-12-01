@@ -13,7 +13,9 @@ Two parts:
 from __future__ import annotations
 
 import json
+import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections.abc import Iterator
@@ -31,10 +33,44 @@ PAUSE_SECONDS = 1.0  # be polite to a free public service
 # --------------------------------------------------------------------------- network
 
 
+RETRY_STATUS = {429, 503}  # "Too Many Requests", "Service Unavailable": temporary, try again
+MAX_RETRIES = 5
+BACKOFF_SECONDS = 10.0  # first wait; doubles with each retry (10, 20, 40, 80, 160 s)
+MAX_WAIT_SECONDS = 300.0  # never wait longer than this for a single retry
+
+
+def _retry_wait(err: urllib.error.HTTPError, attempt: int) -> float:
+    """Seconds to wait before the next try.
+
+    Use the server's `Retry-After` header if it gives a number of seconds,
+    otherwise back off exponentially. Capped at MAX_WAIT_SECONDS.
+    """
+    header = err.headers.get("Retry-After") if err.headers else None
+    try:
+        wait = float(header) if header is not None else BACKOFF_SECONDS * 2**attempt
+    except ValueError:  # Retry-After may also be an HTTP date; then just back off
+        wait = BACKOFF_SECONDS * 2**attempt
+    return min(max(wait, 0.0), MAX_WAIT_SECONDS)
+
+
 def _get_json(url: str, timeout: int = 120) -> dict:
+    """GET a URL as JSON; on 429/503 wait and retry instead of giving up."""
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.load(resp)
+    for attempt in range(MAX_RETRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as err:
+            if err.code not in RETRY_STATUS or attempt == MAX_RETRIES:
+                raise
+            wait = _retry_wait(err, attempt)
+            print(
+                f"  HTTP {err.code}, waiting {wait:.0f} s before retry "
+                f"{attempt + 1}/{MAX_RETRIES} ...",
+                file=sys.stderr,
+            )
+            time.sleep(wait)
+    raise AssertionError("unreachable")
 
 
 def fetch_paged(
